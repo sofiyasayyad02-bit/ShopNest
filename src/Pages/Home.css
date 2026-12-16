@@ -52,7 +52,7 @@
 
 
 .shop-btn {
-  background-color: #0ab3a6;
+  background-color: #7ff9ef;
   color: black;
   border: none;
   padding: 12px 24px;
@@ -64,14 +64,14 @@
 
 
 .shop-btn:hover {
-  background-color: #02867e;
+  background-color: #15f7e4;
 }
 
 
 .deal-btn {
-  background-color: #0ab3a6;
+  background-color: #7ff9ef;
   color: black;
-  border: 1px solid #0ab3a6;
+  border: none;
   padding: 12px 24px;
   border-radius: 7px;
   font-weight: 600;
@@ -80,7 +80,7 @@
 
 
 .deal-btn:hover {
-  background-color: #02867e;
+  background-color: #15f7e4;
 }
 
 
@@ -245,8 +245,7 @@
 
 
     /* Keep the background image */
-    background-image: url("https://img.magnific.com/free-photo/modern-man-casual-outfit-showing-shopping-bag-okay-sign-winking-camera-recommending-shop_1258-300002.jpg?semt=ais_hybrid&w=740&q=80");
-
+    background-image: url('../assets/images/hero-banner2.png');
 
     /* Make the whole product composition visible */
     background-size: cover;
@@ -265,21 +264,14 @@
 
   .hero-section::before {
     content: "";
-
-
     position: absolute;
-
-
     top: -12px;
     left: -12px;
     right: -12px;
     bottom: -12px;
-
-
-    background-image: url("https://img.magnific.com/free-photo/amazed-young-woman-shopaholic-holding-colorful-shopping-bags-look-amused-shop-buying-thi_1258-119761.jpg?semt=ais_hybrid&w=740&q=80");
-
-
+    background-image: url('../assets/images/hero-banner2.png');
     background-size: cover;
+
 
 
     /*
@@ -292,7 +284,7 @@
     background-repeat: no-repeat;
 
 
-    filter: blur(5px);
+    filter: blur(0px);
 
 
     transform: scale(1.03);
@@ -368,6 +360,9 @@
 
     margin-bottom: 18px;
   }
+  .hero-content span {
+    color: #294843;
+  }
 
 
 
@@ -409,9 +404,8 @@
   .shop-btn,
   .deal-btn {
     padding: 10px 17px;
-
-
     font-size: 13px;
+    background-color: #4e978b;
   }
 
 
@@ -609,6 +603,7 @@
 
 .beauty {
   background-color: #f1eafa;
+  
 }
 
 
